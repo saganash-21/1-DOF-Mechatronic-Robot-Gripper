@@ -64,7 +64,7 @@ To prevent crossing links from colliding in 3D, components are distributed acros
       <sub><b>Front View:</b> Symmetric dual-jaw linkage & linear guide slot</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/Dual%20Finger%20Robot%20gripper.jpeg" alt="Kinematic Schematic"><br>
+      <img src="docs/kinematic_schematic.jpeg" alt="Kinematic Schematic"><br>
       <sub><b>Kinematic Schematic:</b> Coupled four-bar & slider-crank loops</sub>
     </td>
   </tr>
