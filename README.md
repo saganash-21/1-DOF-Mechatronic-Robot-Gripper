@@ -7,7 +7,7 @@
 
 Parametric 8-link, 1-DOF dual-finger robot gripper modeled with stepped Z-planes in **Autodesk Inventor**, synthesized analytically in **MATLAB**, and validated under load via **3D Multi-Body Dynamic Simulation**.
 
-![Gripper Isometric Render](docs/Gripper_isometric.jpg)
+![Gripper Isometric Render](docs/Gripper_isometric.jpeg)
 
 ---
 
